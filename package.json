@@ -25,7 +25,7 @@
   "license": "Apache-2.0",
   "dependencies": {
     "@cloudant/cloudant": "1.10.0",
-    "cfenv": "1.2.2",
+    "cfenv": "1.2.6",
     "express": "4.22.2",
     "font-awesome": "4.7.0",
     "hbs": "4.0.4"
